@@ -1,0 +1,8 @@
+streamlit
+langgraph
+groq
+chromadb
+requests
+python-dotenv
+markdown-pdf
+tokenizers<1
